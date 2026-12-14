@@ -1,17 +1,18 @@
 ---
 name: OneNote Discord RPC
-tagline: La pagina OneNote in cui stai scrivendo, dentro Discord
-description: Mentre scrivi su OneNote, Discord mostra la pagina aperta e il suo percorso. Uno script Python che ricostruisce quell'informazione dai file locali dell'app, senza API.
-highlight: Reverse engineering dei cache di OneNote
+tagline: Leggere un formato proprietario senza API
+description: Script Python che ricostruisce la pagina OneNote aperta leggendo i cache locali e i database SQLite dell'app, e la mostra su Discord. Nessuna API disponibile, il formato è stato ricavato per tentativi.
+highlight: Reverse engineering · SQLite · nessuna API
 stack:
-  - Python
-languages: [Python]
+  linguaggi: [Python]
 types: [tool, reverse-engineering]
-priority: 4
+priority: 5
 status: finished
 start_date: 2025-03
 end_date: 2025-04
 ---
+
+Discord che mostra la pagina OneNote su cui stai lavorando, ricostruita dai file locali dell'app perché un'API non esiste.
 
 ## Contesto
 
@@ -41,4 +42,4 @@ Trovare la sequenza di byte che identifica il titolo mi è costato giorni di ten
 
 Funziona su macOS con OneNote aperto. Il titolo può essere una versione precedente a quella visibile, e il percorso può riferirsi all'ultima pagina cambiata invece di quella corrente: sono i due compromessi dell'euristica.
 
-Il progetto è concluso e non è più mantenuto: il formato dei cache non è documentato e un aggiornamento dell'app lo romperebbe.
+Il progetto è concluso: il formato dei cache non è documentato e un aggiornamento dell'app lo romperebbe.
